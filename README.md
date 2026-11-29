@@ -12,21 +12,19 @@ The program divides monthly income after taxes into three categories:
 
 So far, I've created a console menu that lets users enter their monthly income and view how it would be divided using the 50/30/20 method. I've also started using Object-Oriented Programming by creating an Account class to store the monthly income. The class uses separate header and implementation files.
 
-## Files
-
-- main.cpp - Contains the menu and budget calculations.
-- Account.h - Defines the Account class.
-- Account.cpp - Contains the Account class functions.
-
 ## Running the Program
 
-I'm using Clang to compile the program. To compile both C++ files, run:
+Compile the program using the following command:
 
-clang++ main.cpp Account.cpp -o BudgetManager.exe
+powershell
+clang++ main.cpp Account.cpp Transaction.cpp Income.cpp Expense.cpp -o BudgetManager.exe
 
-Then run the program in PowerShell:
 
+Run the program:
+
+powershell
 .\BudgetManager.exe
+
 
 ## Future Plans
 
@@ -69,6 +67,19 @@ Additional updates will be documented here as I continue developing the applicat
 - Improved currency formatting and input validation.
 - Identified and corrected an issue with monetary inputs containing commas.
 - Maintained the original 50/30/20 budgeting method.
+
+
+## Files
+
+- main.cpp - Contains the menu, budget calculations, and input validation.
+- Account.h - Defines the Account class.
+- Account.cpp - Contains the Account class functions for managing income, expenses, and remaining balances.
+- Transaction.h - Defines the Transaction base class.
+- Transaction.cpp - Contains the Transaction class functions for managing transaction amounts.
+- Income.h - Defines the Income class derived from Transaction.
+- Income.cpp - Contains the Income class function for displaying income.
+- Expense.h - Defines the Expense class derived from Transaction.
+- Expense.cpp - Contains the Expense class functions for managing expense amounts, descriptions, and categories.
 
 
 
