@@ -54,3 +54,21 @@ Tested the application to make sure the menu and budget calculations work correc
 
 Additional updates will be documented here as I continue developing the application.
 
+
+## Development Update - November 26, 2026
+
+### Module 5 - Midterm Review
+
+- Created a Transaction base class with derived Income and Expense classes.
+- Expanded the Account class to manage recorded expenses.
+- Added expense categorization for needs and wants.
+- Implemented total expense and remaining balance calculations.
+- Expanded the command-line interface.
+- Implemented inheritance and member function overriding.
+- Used references to reduce unnecessary object copying.
+- Improved currency formatting and input validation.
+- Identified and corrected an issue with monetary inputs containing commas.
+- Maintained the original 50/30/20 budgeting method.
+
+
+
